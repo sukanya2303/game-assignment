@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mind Switch Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>Mind Switch</h1>
+    <p class="instruction">
+      Click the button that matches the <b>COLOR</b> of the word, not the text.
+    </p>
+
+    <div id="wordBox">Let's Start</div>
+
+    <div class="buttons">
+      <button data-color="red">RED</button>
+      <button data-color="blue">BLUE</button>
+      <button data-color="green">GREEN</button>
+      <button data-color="yellow">YELLOW</button>
+    </div>
+
+    <div class="stats">
+      <span>Score: <b id="score">0</b></span>
+      <span>Time: <b id="time">20</b>s</span>
+    </div>
+
+    <button class="start-btn" onclick="startGame()">Start Game</button>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
